@@ -69,8 +69,9 @@
 		<link href="https://en.wikipedia.org/wiki/Willem_Claesz._Heda" refines="#artist" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/nr95014294.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">Suzanne L. Shell</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">Shell, Suzanne L.</meta>
+		<dc:contributor id="transcriber-1">Suzanne Shell</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">Shell, Suzanne</meta>
+		<meta property="schema:alternateName" refines="#transcriber-1">Suzanne L. Shell</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-2">Charles Franks</dc:contributor>
 		<meta property="file-as" refines="#transcriber-2">Franks, Charles</meta>
